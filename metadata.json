@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Vendas de Recicláveis",
+  "description": "Sistema completo de gestão de vendas de materiais recicláveis com tabela de preços por parceiro, controle automatizado de estoque e emissão de relatórios mensais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
